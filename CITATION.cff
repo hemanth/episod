@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use Episod in your research or software, please cite it as below."
+type: software
+title: "Episod: KV-Cache Affinity Routing for Distributed Multi-Turn LLM Serving"
+authors:
+  - family-names: "HM"
+    given-names: "Hemanth"
+repository-code: "https://github.com/hemanth/episod"
+url: "https://github.com/hemanth/episod"
+date-released: "2026-10-03"

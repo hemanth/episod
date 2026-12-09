@@ -120,3 +120,16 @@ The circuit breaker trips after 3 consecutive errors and routes traffic clockwis
 ## License
 
 Apache-2.0
+
+## Citation
+
+If you use **Episod** in your research, please cite:
+
+```bibtex
+@misc{hemanth2026episod,
+  title={Episod: KV-Cache Affinity Routing for Distributed Multi-Turn LLM Serving},
+  author={Hemanth HM},
+  year={2026},
+  howpublished={\url{https://github.com/hemanth/episod}}
+}
+```
